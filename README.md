@@ -1,16 +1,16 @@
-## Hi there 👋
+# Yo, I'm JohnPierce72354 🌿
 
-<!--
-**JohnPierce72354/JohnPierce72354** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Programmer · Dutch, French & a bit of Norwegian
 
-Here are some ideas to get you started:
+> Yo. Graphics programmer, Rust & Linux enjoyer. Loves comics and film photography. Speaks Thai, Greek & a bit of Romanian.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Go & Docker
+- Dart
+- Java
+- TypeScript & React
+- Rust
+- ⚡ I think naming things is the hard part.
+- Python
+- databases
+
+_Always happy to talk shop._
